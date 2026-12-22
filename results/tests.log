@@ -1,0 +1,10 @@
+test_cgc_fit (test_validation.PhysicalChecks.test_cgc_fit) ... ok
+test_inventory_endpoints (test_validation.PhysicalChecks.test_inventory_endpoints) ... ok
+test_no_target_leakage (test_validation.PhysicalChecks.test_no_target_leakage) ... ok
+test_wkb (test_validation.PhysicalChecks.test_wkb) ... ok
+test_yield (test_validation.PhysicalChecks.test_yield) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.700s
+
+OK

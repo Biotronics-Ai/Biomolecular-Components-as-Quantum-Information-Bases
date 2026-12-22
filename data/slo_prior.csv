@@ -1,0 +1,5 @@
+variant,r0_A,gate_cm_inv,lambda_kcal,deltaG_kcal,provenance
+WT,0.6,400,19.5,-6,Klinman2003_Table3_fitted_prior
+L546A,0.7,165,19.5,-6,Klinman2003_Table3_fitted_prior
+L754A,0.7,165,19.5,-6,Klinman2003_Table3_fitted_prior
+I553A,1.0,89,19.5,-6,Klinman2003_Table3_fitted_prior

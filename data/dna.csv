@@ -1,0 +1,5 @@
+context,temperature_K,pH,d2o_fraction,k_ex_s_inv,k_ex_reported_plusminus,k_ex_plot_read_tolerance,p_excited_fraction,p_plot_read_tolerance,role,source_id,locator
+CGC,298.15,6.9,0.1,2800,,200,0.00170,0.00010,calibration_input,Rangadurai2020,Fig. 6a graph read
+CGC,298.15,6.9,1.0,909,142,,0.00160,0.00010,calibration_target,Rangadurai2020,Results text exact rate; Fig. 6a graphical population
+GGC,298.15,6.9,0.1,6400,,200,0.00120,0.00010,heldout_condition_input,Rangadurai2020,Fig. 6b graph read
+GGC,298.15,6.9,1.0,1657,189,,0.00105,0.00010,heldout_target,Rangadurai2020,Results text exact rate; Fig. 6b graphical population

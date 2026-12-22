@@ -1,0 +1,6 @@
+d2o_fraction,normalized_rate,absolute_rate_s_inv,plot_read_tolerance,role,source_id,locator
+0.0,1.0,0.8,,calibration_input,Kuhlenkoetter2011,Fig. 3 caption approximate absolute rate
+0.25,0.67,,0.03,heldout_inventory_target,Kuhlenkoetter2011,Fig. 3a graphical estimate
+0.50,0.42,,0.03,heldout_inventory_target,Kuhlenkoetter2011,Fig. 3a graphical estimate
+0.75,0.23,,0.03,heldout_inventory_target,Kuhlenkoetter2011,Fig. 3a graphical estimate
+1.0,0.125,0.1,,heldout_WKB_target_and_inventory_calibration,Kuhlenkoetter2011,Fig. 3 caption approximate absolute rate; ratio derived from caption

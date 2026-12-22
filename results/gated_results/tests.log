@@ -1,0 +1,36 @@
+test_apparent_transfer_identity (test_gated.GatedTests.test_apparent_transfer_identity) ... ok
+test_calibration_reconstruction_and_positive_times (test_gated.GatedTests.test_calibration_reconstruction_and_positive_times) ... ok
+test_endpoint_factors (test_gated.GatedTests.test_endpoint_factors) ... ok
+test_intermediate_mass_is_distinct (test_gated.GatedTests.test_intermediate_mass_is_distinct) ... ok
+test_mass_only_infeasible (test_gated.GatedTests.test_mass_only_infeasible) ... ok
+test_nominal_predictions (test_gated.GatedTests.test_nominal_predictions) ... ok
+test_one_site_equivalence (test_gated.GatedTests.test_one_site_equivalence) ... ok
+test_target_exclusion (test_gated.GatedTests.test_target_exclusion) ... ok
+test_bounds_and_threshold (test_precise_models.ExactTransmissionTests.test_bounds_and_threshold) ... ok
+test_calibration_reconstruction (test_precise_models.ExactTransmissionTests.test_calibration_reconstruction) ... ok
+test_detailed_balance (test_precise_models.ExactTransmissionTests.test_detailed_balance) ... ok
+test_eckart_symmetric_formula (test_precise_models.ExactTransmissionTests.test_eckart_symmetric_formula) ... ok
+test_independent_ode (test_precise_models.ExactTransmissionTests.test_independent_ode) ... ok
+test_isotope_split_calibration (test_precise_models.ExactTransmissionTests.test_isotope_split_calibration) ... ok
+test_optical_and_directional (test_precise_models.ExactTransmissionTests.test_optical_and_directional) ... ok
+test_predictor_inputs_only (test_precise_models.ExactTransmissionTests.test_predictor_inputs_only) ... ok
+test_quadrature_convergence (test_precise_models.ExactTransmissionTests.test_quadrature_convergence) ... ok
+test_rectangular_independent_formula (test_precise_models.ExactTransmissionTests.test_rectangular_independent_formula) ... ok
+test_arrhenius_anchor (test_v3.RefinedValidationTests.test_arrhenius_anchor) ... ok
+test_equal_rate_calibration (test_v3.RefinedValidationTests.test_equal_rate_calibration) ... ok
+test_kie_calibration (test_v3.RefinedValidationTests.test_kie_calibration) ... ok
+test_loo_excludes_target (test_v3.RefinedValidationTests.test_loo_excludes_target) ... ok
+test_mixed_population_calibration (test_v3.RefinedValidationTests.test_mixed_population_calibration) ... ok
+test_occupancy_normalization (test_v3.RefinedValidationTests.test_occupancy_normalization) ... ok
+test_overlap_independent_quadrature (test_v3.RefinedValidationTests.test_overlap_independent_quadrature) ... ok
+test_quantum_rigid_limit (test_v3.RefinedValidationTests.test_quantum_rigid_limit) ... ok
+test_cgc_fit (test_validation.PhysicalChecks.test_cgc_fit) ... ok
+test_inventory_endpoints (test_validation.PhysicalChecks.test_inventory_endpoints) ... ok
+test_no_target_leakage (test_validation.PhysicalChecks.test_no_target_leakage) ... ok
+test_wkb (test_validation.PhysicalChecks.test_wkb) ... ok
+test_yield (test_validation.PhysicalChecks.test_yield) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 4.642s
+
+OK

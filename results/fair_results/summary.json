@@ -1,0 +1,34 @@
+{
+  "conditional_corners": {
+    "corners": 8192,
+    "min_C_minus_Q": 4.707777837457009,
+    "max_C_minus_Q": 21.845680653126156,
+    "Q_better_count": 8192
+  },
+  "absolute_corners": {
+    "corners": 512,
+    "min_C_minus_Q": 13.173588803962268,
+    "max_C_minus_Q": 18.967294635983578,
+    "Q_better_count": 512
+  },
+  "DNA_paired_corners": {
+    "corners": 64,
+    "min_C_minus_Q": -0.9705942127038902,
+    "max_C_minus_Q": 0.8285739656739182,
+    "Q_better_count": 8
+  },
+  "ribosome_rounding_corners": {
+    "corners": 8,
+    "min_C_minus_Q": 153.93720971764776,
+    "max_C_minus_Q": 1003.6544506175371,
+    "Q_better_count": 8
+  },
+  "calibration_action": 15.927202536686737,
+  "classical_barrier_shift_kcal_mol": 3.762328804025592,
+  "assumptions": "Rigid overlap is a reduced PCET limit; same calibration KIE for both, empirical constant ratio identical. Flexible Arrhenius control uses two isotope parameters.",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}

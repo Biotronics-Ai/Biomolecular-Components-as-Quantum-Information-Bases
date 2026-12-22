@@ -1,0 +1,26 @@
+[
+  {
+    "old_protocol": "DNA H-only branch population",
+    "new_protocol": "DNA H-only sign-gated population",
+    "V7_Q_MAPE": 48.40367314252087,
+    "V7_C_MAPE": 10.267857142857139,
+    "V8_Q_MAPE": 10.267857142857139,
+    "V8_C_MAPE": 10.267857142857139
+  },
+  {
+    "old_protocol": "Optical added-Trp bgA",
+    "new_protocol": "Optical one-anchor bgA",
+    "V7_Q_MAPE": 10.335551077049798,
+    "V7_C_MAPE": 8.067235395871819,
+    "V8_Q_MAPE": 2.3557287860006366,
+    "V8_C_MAPE": 2.3557287860006366
+  },
+  {
+    "old_protocol": "Optical added-Trp raw",
+    "new_protocol": "Optical one-anchor raw",
+    "V7_Q_MAPE": 10.480199398141734,
+    "V7_C_MAPE": 8.209802223210541,
+    "V8_Q_MAPE": 2.17161952048451,
+    "V8_C_MAPE": 2.17161952048451
+  }
+]

@@ -1,0 +1,17 @@
+genome               WKB_shared_width              n=1 MAE=1179 s^-1  MRE=71.15%
+genome               classical_mass_prefactor      n=1 MAE=3006.1 s^-1  MRE=181.42%
+genome               empirical_shared_isotope_ratio n=1 MAE=420.71 s^-1  MRE=25.39%
+genome               isotope_invariant             n=1 MAE=4743 s^-1  MRE=286.24%
+genome               matched_free_energy           n=2 MAE=0.000125 fraction  MRE=10.27%
+proteome             calibrated_gain               n=1 MAE=0.033581 fraction  MRE=22.84%
+proteome             ideal_bright_gain_2           n=1 MAE=0.049573 fraction  MRE=33.72%
+proteome             no_change                     n=1 MAE=0.038 fraction  MRE=25.85%
+ribosome             WKB_width_0.5                 n=1 MAE=0.099996 s^-1  MRE=100.00%
+ribosome             WKB_width_0.8                 n=1 MAE=0.40065 s^-1  MRE=400.65%
+ribosome             classical_mass_prefactor      n=1 MAE=0.46583 s^-1  MRE=465.83%
+ribosome             isotope_invariant             n=1 MAE=0.7 s^-1  MRE=700.00%
+ribosome_inventory   inventory_m=1                 n=3 MAE=0.1225 fraction  MRE=33.33%
+ribosome_inventory   inventory_m=2                 n=3 MAE=0.035439 fraction  MRE=9.78%
+ribosome_inventory   inventory_m=3                 n=3 MAE=0.0053646 fraction  MRE=2.20%
+ribosome_inventory   inventory_m=4                 n=3 MAE=0.012773 fraction  MRE=2.81%
+ribosome_inventory   inventory_m=infinity          n=3 MAE=0.053873 fraction  MRE=11.89%

@@ -1,0 +1,7 @@
+wavelength_nm,sample,yield_fraction,reported_plusminus_fraction,role,source_id,locator
+280,Trp,0.124,0.011,context,Babcock2024,Table 1
+280,TuD,0.106,0.006,calibration_input,Babcock2024,Table 1
+280,MT,0.176,0.021,calibration_target_and_fixed_gain_test,Babcock2024,Table 1
+295,Trp,0.114,0.011,context,Babcock2024,Table 1
+295,TuD,0.109,0.013,heldout_condition_input,Babcock2024,Table 1
+295,MT,0.147,0.016,heldout_target,Babcock2024,Table 1

@@ -1,0 +1,130 @@
+domain,protocol,observable,quantum_model,classical_model,role,settings,n,feasible,quantum_MAPE_pct,classical_MAPE_pct,quantum_lower,classical_lower,ties,infeasible
+SLO,2014_to_2017_absolute,D rate,quantum_rigid,classical_activated,primary,,6,6,25.03460177022799,40.78518488891623,5,0,1,0
+SLO,2014_to_2017_absolute,D rate,quantum_rigid,empirical_constant_ratio,alternative,,6,6,25.03460177022799,25.03460177022785,0,0,6,0
+SLO,2014_to_2017_absolute,D rate,quantum_sampling_c0.005_omega250,classical_activated,alternative,,6,6,25.211662595741345,40.78518488891623,5,0,1,0
+SLO,2014_to_2017_absolute,D rate,quantum_sampling_c0.005_omega500,classical_activated,alternative,,6,6,25.131633736362645,40.78518488891623,5,0,1,0
+SLO,2014_to_2017_absolute,D rate,quantum_sampling_c0.02_omega250,classical_activated,alternative,,6,6,25.726985303696733,40.78518488891623,5,0,1,0
+SLO,2014_to_2017_absolute,D rate,quantum_sampling_c0.02_omega500,classical_activated,alternative,,6,6,25.41474212698242,40.78518488891623,5,0,1,0
+SLO,2014_to_2017_absolute,D rate,quantum_sampling_c0.05_omega250,classical_activated,alternative,,6,6,26.69135916308819,40.78518488891623,5,0,1,0
+SLO,2014_to_2017_absolute,D rate,quantum_sampling_c0.05_omega500,classical_activated,alternative,,6,6,25.947413503206377,40.78518488891623,5,0,1,0
+SLO,2014_to_2017_conditional,D rate,quantum_rigid,classical_activated,primary,,6,6,10.664634259452251,29.976904895040715,5,0,1,0
+SLO,2014_to_2017_conditional,D rate,quantum_rigid,empirical_constant_ratio,alternative,,6,6,10.664634259452251,10.664634259452143,0,0,6,0
+SLO,2014_to_2017_conditional,D rate,quantum_sampling_c0.005_omega250,classical_activated,alternative,,6,6,10.791261857473037,29.976904895040715,5,0,1,0
+SLO,2014_to_2017_conditional,D rate,quantum_sampling_c0.005_omega500,classical_activated,alternative,,6,6,10.733760307067067,29.976904895040715,5,0,1,0
+SLO,2014_to_2017_conditional,D rate,quantum_sampling_c0.02_omega250,classical_activated,alternative,,6,6,11.159419783969767,29.976904895040715,5,0,1,0
+SLO,2014_to_2017_conditional,D rate,quantum_sampling_c0.02_omega500,classical_activated,alternative,,6,6,10.935337158725064,29.976904895040715,5,0,1,0
+SLO,2014_to_2017_conditional,D rate,quantum_sampling_c0.05_omega250,classical_activated,alternative,,6,6,11.846839347244662,29.976904895040715,5,0,1,0
+SLO,2014_to_2017_conditional,D rate,quantum_sampling_c0.05_omega500,classical_activated,alternative,,6,6,11.314154813765846,29.976904895040715,5,0,1,0
+SLO,2017_leave_one_temperature_out,D rate,quantum_rigid,classical_activated,primary,,6,6,10.70239665192885,20.699432813748544,3,3,0,0
+SLO,2017_leave_one_temperature_out,D rate,quantum_rigid,empirical_constant_ratio,alternative,,6,6,10.70239665192885,10.70239665192885,0,0,6,0
+SLO,2017_leave_one_temperature_out,D rate,quantum_rigid,empirical_two_parameter_arrhenius,alternative,,6,6,10.70239665192885,13.273105911158552,3,3,0,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1; Kloc=10.15,1,1,12.723740895256785,12.723740895256785,0,0,1,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1; Kloc=10.15,1,1,7.559835574596652,7.559835574596652,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1; Kloc=12.0,1,1,12.72374089525653,12.72374089525653,0,0,1,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1; Kloc=12.0,1,1,7.559835574596652,7.559835574596652,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1; Kloc=16.0,1,1,12.723740895256807,12.723740895256807,0,0,1,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1; Kloc=16.0,1,1,7.559835574596652,7.559835574596652,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1; Kloc=4.0,1,0,,,0,0,0,1
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1; Kloc=4.0,1,0,,,0,0,0,1
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1; Kloc=6.0,1,1,12.723740895256785,12.723740895256785,0,0,1,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1; Kloc=6.0,1,1,7.559835574596652,7.559835574596652,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1; Kloc=8.0,1,1,12.72374089525633,12.723740895256297,0,0,1,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1; Kloc=8.0,1,1,7.559835574596652,7.559835574596652,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,primary,GGC n=1; eta_ratio=1.2434011; Kloc=10.15,1,1,10.338699575641064,10.338699575641064,0,0,1,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,primary,GGC n=1; eta_ratio=1.2434011; Kloc=10.15,1,1,7.559835574596652,7.559835574596652,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1.2434011; Kloc=12.0,1,1,10.336975027524387,10.336975027524364,0,0,1,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1.2434011; Kloc=12.0,1,1,7.559835574596652,7.559835574596652,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1.2434011; Kloc=16.0,1,1,10.33470823724243,10.33470823724243,0,0,1,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1.2434011; Kloc=16.0,1,1,7.559835574596652,7.559835574596652,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1.2434011; Kloc=4.0,1,0,,,0,0,0,1
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1.2434011; Kloc=4.0,1,0,,,0,0,0,1
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1.2434011; Kloc=6.0,1,1,10.347285309794497,10.347285309794497,0,0,1,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1.2434011; Kloc=6.0,1,1,7.559835574596652,7.559835574596652,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1.2434011; Kloc=8.0,1,1,10.341862181763585,10.341862181763585,0,0,1,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=1; eta_ratio=1.2434011; Kloc=8.0,1,1,7.559835574596652,7.559835574596652,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1; Kloc=10.15,1,1,12.566013380234287,12.517435204171989,0,1,0,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1; Kloc=10.15,1,1,7.559845619600525,7.559845619600525,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1; Kloc=12.0,1,1,12.53620116388574,12.486817782956926,0,1,0,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1; Kloc=12.0,1,1,7.559845619600525,7.559845619600525,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1; Kloc=16.0,1,1,12.486790660026603,12.437064455741531,0,1,0,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1; Kloc=16.0,1,1,7.559845619600525,7.559845619600525,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1; Kloc=4.0,1,0,,,0,0,0,1
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1; Kloc=4.0,1,0,,,0,0,0,1
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1; Kloc=6.0,1,1,12.66280021570868,12.62008230178937,0,1,0,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1; Kloc=6.0,1,1,7.559845619600525,7.559845619600525,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1; Kloc=8.0,1,1,12.609390403567367,12.562800274080576,0,1,0,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1; Kloc=8.0,1,1,7.559845619600525,7.559845619600525,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1.2434011; Kloc=10.15,1,1,10.120380902672622,10.060655279446816,0,1,0,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1.2434011; Kloc=10.15,1,1,7.559845619600525,7.559845619600525,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1.2434011; Kloc=12.0,1,1,10.081083273206115,10.020810109914336,0,1,0,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1.2434011; Kloc=12.0,1,1,7.559845619600525,7.559845619600525,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1.2434011; Kloc=16.0,1,1,10.0176450437639,9.957691685521064,0,1,0,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1.2434011; Kloc=16.0,1,1,7.559845619600525,7.559845619600525,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1.2434011; Kloc=4.0,1,0,,,0,0,0,1
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1.2434011; Kloc=4.0,1,0,,,0,0,0,1
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1.2434011; Kloc=6.0,1,1,10.255652825942196,10.20186919726025,0,1,0,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1.2434011; Kloc=6.0,1,1,7.559845619600525,7.559845619600525,0,0,1,0
+DNA,CGC to GGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1.2434011; Kloc=8.0,1,1,10.179295427670631,10.121402660054146,0,1,0,0
+DNA,CGC to GGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,GGC n=2; eta_ratio=1.2434011; Kloc=8.0,1,1,7.559845619600525,7.559845619600525,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1; Kloc=10.15,1,1,13.729871105774262,13.729871105774262,0,0,1,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1; Kloc=10.15,1,1,7.025351322441087,7.025351322441087,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1; Kloc=12.0,1,1,13.729871105774262,13.729871105774262,0,0,1,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1; Kloc=12.0,1,1,7.025351322441087,7.025351322441087,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1; Kloc=16.0,1,1,13.729871105774327,13.729871105774327,0,0,1,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1; Kloc=16.0,1,1,7.025351322441087,7.025351322441087,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1; Kloc=4.0,1,0,,,0,0,0,1
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1; Kloc=4.0,1,0,,,0,0,0,1
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1; Kloc=6.0,1,1,13.729871105774327,13.729871105774327,0,0,1,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1; Kloc=6.0,1,1,7.025351322441087,7.025351322441087,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1; Kloc=8.0,1,1,13.72987110577406,13.72987110577406,0,0,1,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1; Kloc=8.0,1,1,7.025351322441087,7.025351322441087,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,primary,CGC n=1; eta_ratio=1.2434011; Kloc=10.15,1,1,10.958547702990806,10.958547702990806,0,0,1,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,primary,CGC n=1; eta_ratio=1.2434011; Kloc=10.15,1,1,7.025351322441087,7.025351322441087,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1.2434011; Kloc=12.0,1,1,10.956628503889032,10.956628503889032,0,0,1,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1.2434011; Kloc=12.0,1,1,7.025351322441087,7.025351322441087,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1.2434011; Kloc=16.0,1,1,10.95410645798609,10.95410645798609,0,0,1,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1.2434011; Kloc=16.0,1,1,7.025351322441087,7.025351322441087,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1.2434011; Kloc=4.0,1,0,,,0,0,0,1
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1.2434011; Kloc=4.0,1,0,,,0,0,0,1
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1.2434011; Kloc=6.0,1,1,10.968108377851959,10.968108377851959,0,0,1,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1.2434011; Kloc=6.0,1,1,7.025351322441087,7.025351322441087,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1.2434011; Kloc=8.0,1,1,10.962068297956051,10.96206829795603,0,0,1,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=1; eta_ratio=1.2434011; Kloc=8.0,1,1,7.025351322441087,7.025351322441087,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1; Kloc=10.15,1,1,13.51961522047247,13.464194497205462,0,1,0,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1; Kloc=10.15,1,1,7.025388968871349,7.025388968871349,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1; Kloc=12.0,1,1,13.485551884537262,13.429490390911925,0,1,0,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1; Kloc=12.0,1,1,7.025388968871349,7.025388968871349,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1; Kloc=16.0,1,1,13.429459725863047,13.373474663701156,0,1,0,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1; Kloc=16.0,1,1,7.025388968871349,7.025388968871349,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1; Kloc=4.0,1,0,,,0,0,0,1
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1; Kloc=4.0,1,0,,,0,0,0,1
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1; Kloc=6.0,1,1,13.6313273635559,13.581811272417799,0,1,0,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1; Kloc=6.0,1,1,7.025388968871349,7.025388968871349,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1; Kloc=8.0,1,1,13.56946983180638,13.515936043110344,0,1,0,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1; Kloc=8.0,1,1,7.025388968871349,7.025388968871349,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1.2434011; Kloc=10.15,1,1,10.708480418519684,10.645928665825988,0,1,0,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1.2434011; Kloc=10.15,1,1,7.025388968871349,7.025388968871349,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1.2434011; Kloc=12.0,1,1,10.667278987745021,10.604364784088972,0,1,0,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1.2434011; Kloc=12.0,1,1,7.025388968871349,7.025388968871349,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1.2434011; Kloc=16.0,1,1,10.60105791007846,10.538811581125396,0,1,0,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1.2434011; Kloc=16.0,1,1,7.025388968871349,7.025388968871349,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1.2434011; Kloc=4.0,1,0,,,0,0,0,1
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1.2434011; Kloc=4.0,1,0,,,0,0,0,1
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1.2434011; Kloc=6.0,1,1,10.85137387070958,10.794377886547736,0,1,0,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1.2434011; Kloc=6.0,1,1,7.025388968871349,7.025388968871349,0,0,1,0
+DNA,GGC to CGC,D exchange rate,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1.2434011; Kloc=8.0,1,1,10.770509384406202,10.709568562784622,0,1,0,0
+DNA,GGC to CGC,D excited-state population,gated quantum overlap,gated activated,scenario_sensitivity,CGC n=2; eta_ratio=1.2434011; Kloc=8.0,1,1,7.025388968871349,7.025388968871349,0,0,1,0
+DNA,CGC to GGC,D exchange rate,single barrier Eckart,single barrier activated,previous_architecture,GGC n=1; eta_ratio=1,1,1,26.232894684244368,25.394091286879352,0,1,0,0
+DNA,CGC to GGC,D exchange rate,single barrier Eckart,single barrier activated,previous_architecture,GGC n=1; eta_ratio=1.2434011,1,1,25.857042437429524,25.394062788356187,0,1,0,0
+DNA,CGC to GGC,D exchange rate,single barrier Eckart,single barrier activated,previous_architecture,GGC n=2; eta_ratio=1,1,1,26.28784971210305,25.39399961213602,0,1,0,0
+DNA,CGC to GGC,D exchange rate,single barrier Eckart,single barrier activated,previous_architecture,GGC n=2; eta_ratio=1.2434011,1,1,25.890721094295866,25.393975965950744,0,1,0,0
+DNA,GGC to CGC,D exchange rate,single barrier Eckart,single barrier activated,previous_architecture,CGC n=1; eta_ratio=1,1,1,21.30056150985147,20.25430124129455,0,1,0,0
+DNA,GGC to CGC,D exchange rate,single barrier Eckart,single barrier activated,previous_architecture,CGC n=1; eta_ratio=1.2434011,1,1,20.954216810911397,20.254270541967358,0,1,0,0
+DNA,GGC to CGC,D exchange rate,single barrier Eckart,single barrier activated,previous_architecture,CGC n=2; eta_ratio=1,1,1,21.360022552080803,20.254179913007864,0,1,0,0
+DNA,GGC to CGC,D exchange rate,single barrier Eckart,single barrier activated,previous_architecture,CGC n=2; eta_ratio=1.2434011,1,1,20.99686664058462,20.254150841333598,0,1,0,0
+Ribosome,H-only calibration,D rate,exact Eckart,classical step transmission,scenario_sensitivity,0.5 A; a=0 ,1,1,99.31229734538117,700.0,1,0,0,0
+Ribosome,H-only calibration,D rate,exact Eckart,classical step transmission,primary,0.5 A; a=0.5 ,1,1,99.51360008668115,465.8258377245202,1,0,0,0
+Ribosome,H-only calibration,D rate,exact Eckart,classical step transmission,scenario_sensitivity,0.8 A; a=0 ,1,1,31.224474941904255,700.0,1,0,0,0
+Ribosome,H-only calibration,D rate,exact Eckart,classical step transmission,primary,0.8 A; a=0.5 ,1,1,7.18725192004589,465.8258377245202,1,0,0,0
+Optical,280 to 295 nm,fluorescence yield,effective radiative gain,equivalent nonradiative branching,effective_equivalence,295 nm MT ,1,1,22.781801536870148,22.781801536870148,0,0,1,0
+Optical,280 to 295 nm,fluorescence yield,effective radiative gain,no-change baseline,effective_control,295 nm MT ,1,1,22.781801536870148,25.850340136054417,1,0,0,0

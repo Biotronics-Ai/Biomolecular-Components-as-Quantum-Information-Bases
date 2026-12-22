@@ -1,0 +1,31 @@
+{
+  "optical": {
+    "calibration_wavelength_nm": 280,
+    "effective_gain": 1.8014288331196187,
+    "fixed_ideal_bright_gain": 2,
+    "assumption": "unchanged nonradiative rate; effective scalar gain"
+  },
+  "dna": {
+    "temperature_K": 298.15,
+    "calibration_context": "CGC",
+    "shared_width_angstrom": 0.6738448988437958,
+    "CGC_effective_barrier_eV": 0.5831392714231862,
+    "GGC_effective_barrier_eV": 0.5539038108854756,
+    "prefactor_s_inv": 6212437991620.116,
+    "fit_to": "CGC H-rich and D rates; GGC H-rich rate only",
+    "caveat": "k_ex effective barrier, not microscopic transition-state geometry"
+  },
+  "ribosome": {
+    "temperature_K": 310.15,
+    "H_rate_rounded": 0.8,
+    "WKB_widths_A": [
+      0.5,
+      0.8
+    ],
+    "inventory_endpoint_ratio": 0.125,
+    "WKB_height_eV": {
+      "0.5": 1.8630964985620588,
+      "0.8": 0.8077325556347592
+    }
+  }
+}

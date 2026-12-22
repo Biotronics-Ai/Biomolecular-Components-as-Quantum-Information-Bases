@@ -1,0 +1,9 @@
+domain,protocol,observable,quantum_model,classical_model,role,settings,n,feasible,quantum_MAPE_pct,classical_MAPE_pct,quantum_lower,classical_lower,ties,infeasible
+SLO,2014_to_2017_absolute,reported KIE,quantum rigid,classical activated,derived_readout,,6,6,12.793246685074857,48.97954309918646,5,0,1,0
+SLO,2014_to_2017_absolute,H rate,shared H Arrhenius input,shared H Arrhenius input,derived_readout,,6,6,16.756265437775273,16.756265437775273,0,0,6,0
+SLO,2014_to_2017_conditional,reported KIE,quantum rigid,classical activated,derived_readout,,6,6,12.793246685074863,48.97954309918646,5,0,1,0
+SLO,2017_leave_one_temperature_out,reported KIE,quantum rigid,classical activated,derived_readout,,6,6,10.865576715190633,20.766087169231046,4,2,0,0
+DNA,CGC to GGC,apparent forward rate,gated quantum overlap,gated activated,derived_readout,GGC two-state apparent rate reconstructed from same k_ex and graphical p,1,1,3.560452689514404,3.560452689514404,0,0,1,0
+DNA,CGC to GGC,apparent reverse rate,gated quantum overlap,gated activated,derived_readout,GGC two-state apparent rate reconstructed from same k_ex and graphical p,1,1,10.345824215743605,10.345824215743605,0,0,1,0
+DNA,GGC to CGC,apparent forward rate,gated quantum overlap,gated activated,derived_readout,CGC two-state apparent rate reconstructed from same k_ex and graphical p,1,1,3.1633199045772997,3.1633199045772997,0,0,1,0
+DNA,GGC to CGC,apparent reverse rate,gated quantum overlap,gated activated,derived_readout,CGC two-state apparent rate reconstructed from same k_ex and graphical p,1,1,10.971040055231862,10.971040055231862,0,0,1,0

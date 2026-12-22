@@ -1,0 +1,15 @@
+observable,condition,value,reported_plusminus,unit,role,source,locator
+yield,280_MT_uncorrected_lower,0.157,0.013,fraction,sensitivity_input,Babcock2024,Table 1 and supporting information
+yield,280_MT_scattering_corrected_upper,0.195,0.028,fraction,sensitivity_input,Babcock2024,Table 1 and supporting information
+absorption_fraction,280_Trp,0.49,,fraction,context,Babcock2024,Supporting information
+emission_peak,280_MT,327,0.5,nm,spectral_input,Babcock2024,Table S2
+emission_peak,280_TuD,328,0.5,nm,spectral_input,Babcock2024,Table S2
+emission_peak,295_MT,327,0.5,nm,spectral_input,Babcock2024,Table S2
+emission_peak,295_TuD,328,0.5,nm,spectral_input,Babcock2024,Table S2
+emission_fwhm,280_MT,5500,100,cm^-1,spectral_input,Babcock2024,Table S2
+emission_fwhm,280_TuD,5600,100,cm^-1,spectral_input,Babcock2024,Table S2
+emission_fwhm,295_MT,5400,100,cm^-1,spectral_input,Babcock2024,Table S2
+emission_fwhm,295_TuD,5600,100,cm^-1,spectral_input,Babcock2024,Table S2
+quenching_KQ,free_tubulin,7.46,0.4,ns^-1,reference,Kalra2023,Table 1
+quenching_KQ,13PF_MT,23.84,0.8,ns^-1,calibration,Kalra2023,Table 1
+quenching_KQ,14PF_MT,21.59,0.9,ns^-1,heldout_target,Kalra2023,Table 1

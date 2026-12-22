@@ -1,0 +1,40 @@
+{
+  "slo": {
+    "2014_to_2017_conditional": {
+      "counts": {
+        "quantum": 5,
+        "tie": 1
+      },
+      "Q_MAPE": 10.664634259452251,
+      "C_MAPE": 29.976904895040715
+    },
+    "2014_to_2017_absolute": {
+      "counts": {
+        "quantum": 5,
+        "tie": 1
+      },
+      "Q_MAPE": 25.03460177022799,
+      "C_MAPE": 40.78518488891623
+    },
+    "2017_leave_one_temperature_out": {
+      "counts": {
+        "quantum": 3,
+        "classical": 3
+      },
+      "Q_MAPE": 10.70239665192885,
+      "C_MAPE": 20.699432813748544
+    }
+  },
+  "DNA_gated_rate_grid": {
+    "tie": 20,
+    "infeasible": 8,
+    "classical": 20
+  },
+  "DNA_gated_primary": {
+    "tie": 2
+  },
+  "ribosome_all_scenarios": {
+    "quantum": 4
+  },
+  "notes": "Only DNA has an explicit gated classical comparator. SLO and ribosome use different specified classical references; optical and inventory are effective controls. Repeated protocols/scenarios are not independent trials. No pooled cross-domain accuracy."
+}

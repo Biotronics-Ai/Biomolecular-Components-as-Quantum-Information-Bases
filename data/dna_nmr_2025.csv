@@ -1,0 +1,2 @@
+sample,temperature_K,pH,d2o_fraction,p_excited_fraction,p_excited_pm,k_ex_s_inv,k_ex_pm,local_g_enol_fraction,role
+hp-GT,298.15,6.8,0.1,0.00174,0.00006,3304,192,0.8,context_only_not_sequence_matched

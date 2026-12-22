@@ -1,0 +1,271 @@
+domain,model,case,prediction,unit
+proteome,spectral_moment_gain,280_MT_uncorrected_lower,0.16109936392968466,fraction
+proteome,spectral_moment_gain,280_MT_uncorrected_lower_-1_-1_-1,0.1384369112081678,fraction
+proteome,spectral_moment_gain,280_MT_uncorrected_lower_-1_-1_1,0.1737215694831969,fraction
+proteome,spectral_moment_gain,280_MT_uncorrected_lower_-1_1_-1,0.12399991768267844,fraction
+proteome,spectral_moment_gain,280_MT_uncorrected_lower_-1_1_1,0.15627231986298026,fraction
+proteome,spectral_moment_gain,280_MT_uncorrected_lower_1_-1_-1,0.1636244646618133,fraction
+proteome,spectral_moment_gain,280_MT_uncorrected_lower_1_-1_1,0.20381024646894183,fraction
+proteome,spectral_moment_gain,280_MT_uncorrected_lower_1_1_-1,0.14700896447744377,fraction
+proteome,spectral_moment_gain,280_MT_uncorrected_lower_1_1_1,0.18401182369166275,fraction
+proteome,spectral_moment_gain,280_MT_scattering_corrected_upper,0.19985633771431505,fraction
+proteome,spectral_moment_gain,280_MT_scattering_corrected_upper_-1_-1_-1,0.16071518859448006,fraction
+proteome,spectral_moment_gain,280_MT_scattering_corrected_upper_-1_-1_1,0.20035762356459236,fraction
+proteome,spectral_moment_gain,280_MT_scattering_corrected_upper_-1_1_-1,0.14434412971776783,fraction
+proteome,spectral_moment_gain,280_MT_scattering_corrected_upper_-1_1_1,0.18081842430578388,fraction
+proteome,spectral_moment_gain,280_MT_scattering_corrected_upper_1_-1_-1,0.2151520394335299,fraction
+proteome,spectral_moment_gain,280_MT_scattering_corrected_upper_1_-1_1,0.26399835925208964,fraction
+proteome,spectral_moment_gain,280_MT_scattering_corrected_upper_1_1_-1,0.19452103441368393,fraction
+proteome,spectral_moment_gain,280_MT_scattering_corrected_upper_1_1_1,0.24011645335482967,fraction
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, -1, -1, -1, -1)",1860.0273541794882,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, -1, -1, -1, -1)",0.001031217722802647,fraction
+genome,empirical_directional_ratio,"(-1, -1, -1, -1, -1, -1)",1829.0572478465551,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, -1, -1, -1, 1)",1861.7979694083165,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, -1, -1, -1, 1)",0.0012187271122462411,fraction
+genome,empirical_directional_ratio,"(-1, -1, -1, -1, -1, 1)",1829.034348707933,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, -1, -1, 1, -1)",1854.4512349266977,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, -1, -1, 1, -1)",0.0011687865831137058,fraction
+genome,empirical_directional_ratio,"(-1, -1, -1, -1, 1, -1)",1828.9427521534458,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, -1, -1, 1, 1)",1855.9291072960168,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, -1, -1, 1, 1)",0.0013812759404285707,fraction
+genome,empirical_directional_ratio,"(-1, -1, -1, -1, 1, 1)",1828.9656512920678,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, -1, 1, -1, -1)",1864.1847406062643,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, -1, 1, -1, -1)",0.0009165595418955238,fraction
+genome,empirical_directional_ratio,"(-1, -1, -1, 1, -1, -1)",1829.2137681159422,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, -1, 1, -1, 1)",1866.2589807775996,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, -1, 1, -1, 1)",0.0010832429003122034,fraction
+genome,empirical_directional_ratio,"(-1, -1, -1, 1, -1, 1)",1829.1526915113873,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, -1, 1, 1, -1)",1858.4475879150295,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, -1, 1, 1, -1)",0.0010388484163777326,fraction
+genome,empirical_directional_ratio,"(-1, -1, -1, 1, 1, -1)",1829.0712560386473,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, -1, 1, 1, 1)",1860.2009013058696,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, -1, 1, 1, 1)",0.0012277436122906705,fraction
+genome,empirical_directional_ratio,"(-1, -1, -1, 1, 1, 1)",1829.0508971704623,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, 1, -1, -1, -1)",1982.776521127473,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, 1, -1, -1, -1)",0.001031217722802647,fraction
+genome,empirical_directional_ratio,"(-1, -1, 1, -1, -1, -1)",1947.0609412560098,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, 1, -1, -1, 1)",1984.6633666396526,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, 1, -1, -1, 1)",0.0012187271122462411,fraction
+genome,empirical_directional_ratio,"(-1, -1, 1, -1, -1, 1)",1947.036564753606,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, 1, -1, 1, -1)",1976.3530092044177,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, 1, -1, 1, -1)",0.0011687865831137058,fraction
+genome,empirical_directional_ratio,"(-1, -1, 1, -1, 1, -1)",1946.9390587439905,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, 1, -1, 1, 1)",1977.9278805399263,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, 1, -1, 1, 1)",0.0013812759404285707,fraction
+genome,empirical_directional_ratio,"(-1, -1, 1, -1, 1, 1)",1946.9634352463943,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, 1, 1, -1, -1)",1987.6966393224156,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, 1, 1, -1, -1)",0.0009165595418955238,fraction
+genome,empirical_directional_ratio,"(-1, -1, 1, 1, -1, -1)",1947.227559607293,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, 1, 1, -1, 1)",1989.9071096428186,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, 1, 1, -1, 1)",0.0010832429003122034,fraction
+genome,empirical_directional_ratio,"(-1, -1, 1, 1, -1, 1)",1947.1625425766379,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, 1, 1, 1, -1)",1981.0663008205,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, 1, 1, 1, -1)",0.0010388484163777326,fraction
+genome,empirical_directional_ratio,"(-1, -1, 1, 1, 1, -1)",1947.0758532024308,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, -1, 1, 1, 1, 1)",1982.9347066427358,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, -1, 1, 1, 1, 1)",0.0012277436122906705,fraction
+genome,empirical_directional_ratio,"(-1, -1, 1, 1, 1, 1)",1947.0541808588791,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, -1, -1, -1, -1)",2529.1382440048314,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, -1, -1, -1, -1)",0.001031217722802647,fraction
+genome,empirical_directional_ratio,"(-1, 1, -1, -1, -1, -1)",2506.3092144546667,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, -1, -1, -1, 1)",2530.4357598110378,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, -1, -1, -1, 1)",0.0012187271122462411,fraction
+genome,empirical_directional_ratio,"(-1, 1, -1, -1, -1, 1)",2506.277836365108,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, -1, -1, 1, -1)",2523.4792490101536,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, -1, -1, 1, -1)",0.0011687865831137058,fraction
+genome,empirical_directional_ratio,"(-1, 1, -1, -1, 1, -1)",2506.1523240068727,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, -1, -1, 1, 1)",2524.4866056309006,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, -1, -1, 1, 1)",0.0013812759404285707,fraction
+genome,empirical_directional_ratio,"(-1, 1, -1, -1, 1, 1)",2506.1837020964313,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, -1, 1, -1, -1)",2533.9650291220773,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, -1, 1, -1, -1)",0.0009165595418955238,fraction
+genome,empirical_directional_ratio,"(-1, 1, -1, 1, -1, -1)",2506.523690078038,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, -1, 1, -1, 1)",2535.582797277608,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, -1, 1, -1, 1)",0.0010832429003122034,fraction
+genome,empirical_directional_ratio,"(-1, 1, -1, 1, -1, 1)",2506.4399984073902,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, -1, 1, 1, -1)",2527.886220701064,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, -1, 1, 1, -1)",0.0010388484163777326,fraction
+genome,empirical_directional_ratio,"(-1, 1, -1, 1, 1, -1)",2506.3284095131917,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, -1, 1, 1, 1)",2529.1658667188376,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, -1, 1, 1, 1)",0.0012277436122906705,fraction
+genome,empirical_directional_ratio,"(-1, 1, -1, 1, 1, 1)",2506.3005122896425,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, 1, -1, -1, -1)",2694.336470451875,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, 1, -1, -1, -1)",0.001031217722802647,fraction
+genome,empirical_directional_ratio,"(-1, 1, 1, -1, -1, -1)",2668.0065831291613,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, 1, -1, -1, 1)",2695.719340954938,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, 1, -1, -1, 1)",0.0012187271122462411,fraction
+genome,empirical_directional_ratio,"(-1, 1, 1, -1, -1, 1)",2667.9731806467275,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, 1, -1, 1, -1)",2687.819711597119,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, 1, -1, 1, -1)",0.0011687865831137058,fraction
+genome,empirical_directional_ratio,"(-1, 1, 1, -1, 1, -1)",2667.839570716993,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, 1, -1, 1, 1)",2688.89337435821,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, 1, -1, 1, 1)",0.0013812759404285707,fraction
+genome,empirical_directional_ratio,"(-1, 1, 1, -1, 1, 1)",2667.8729731994267,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, 1, 1, -1, -1)",2699.9966702473725,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, 1, 1, -1, -1)",0.0009165595418955238,fraction
+genome,empirical_directional_ratio,"(-1, 1, 1, 1, -1, -1)",2668.234895889524,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, 1, 1, -1, 1)",2701.720778608544,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, 1, 1, -1, 1)",0.0010832429003122034,fraction
+genome,empirical_directional_ratio,"(-1, 1, 1, 1, -1, 1)",2668.1458047562537,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, 1, 1, 1, -1)",2692.9738798037406,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, 1, 1, 1, -1)",0.0010388484163777326,fraction
+genome,empirical_directional_ratio,"(-1, 1, 1, 1, 1, -1)",2668.0270165785587,s^-1
+genome,eckart_isotope_split_shared_curvature,"(-1, 1, 1, 1, 1, 1)",2694.337708504421,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(-1, 1, 1, 1, 1, 1)",0.0012277436122906705,fraction
+genome,empirical_directional_ratio,"(-1, 1, 1, 1, 1, 1)",2667.9973195341354,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, -1, -1, -1, -1)",1612.6404661488386,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, -1, -1, -1, -1)",0.001031217722802647,fraction
+genome,empirical_directional_ratio,"(1, -1, -1, -1, -1, -1)",1585.1829481336808,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, -1, -1, -1, 1)",1614.5550823903534,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, -1, -1, -1, 1)",0.0012187271122462411,fraction
+genome,empirical_directional_ratio,"(1, -1, -1, -1, -1, 1)",1585.163102213542,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, -1, -1, 1, -1)",1608.2727730697052,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, -1, -1, 1, -1)",0.0011687865831137058,fraction
+genome,empirical_directional_ratio,"(1, -1, -1, -1, 1, -1)",1585.0837185329863,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, -1, -1, 1, 1)",1609.9071951745143,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, -1, -1, 1, 1)",0.0013812759404285707,fraction
+genome,empirical_directional_ratio,"(1, -1, -1, -1, 1, 1)",1585.1035644531253,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, -1, 1, -1, -1)",1615.4188070440011,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, -1, 1, -1, -1)",0.0009165595418955238,fraction
+genome,empirical_directional_ratio,"(1, -1, -1, 1, -1, -1)",1585.3185990338166,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, -1, 1, -1, 1)",1617.6187963550317,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, -1, 1, -1, 1)",0.0010832429003122034,fraction
+genome,empirical_directional_ratio,"(1, -1, -1, 1, -1, 1)",1585.2656659765357,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, -1, 1, 1, -1)",1611.0246384927136,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, -1, 1, 1, -1)",0.0010388484163777326,fraction
+genome,empirical_directional_ratio,"(1, -1, -1, 1, 1, -1)",1585.1950885668277,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, -1, 1, 1, 1)",1612.9228051152015,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, -1, 1, 1, 1)",0.0012277436122906705,fraction
+genome,empirical_directional_ratio,"(1, -1, -1, 1, 1, 1)",1585.177444214401,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, 1, -1, -1, -1)",1719.6603810518804,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, 1, -1, -1, -1)",0.001031217722802647,fraction
+genome,empirical_directional_ratio,"(1, -1, 1, -1, -1, -1)",1687.4528157552086,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, 1, -1, -1, 1)",1721.700759841168,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, 1, -1, -1, 1)",0.0012187271122462411,fraction
+genome,empirical_directional_ratio,"(1, -1, 1, -1, -1, 1)",1687.431689453125,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, 1, -1, 1, -1)",1714.543842966059,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, 1, -1, 1, -1)",0.0011687865831137058,fraction
+genome,empirical_directional_ratio,"(1, -1, 1, -1, 1, -1)",1687.3471842447918,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, 1, -1, 1, 1)",1716.285539743754,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, 1, -1, 1, 1)",0.0013812759404285707,fraction
+genome,empirical_directional_ratio,"(1, -1, 1, -1, 1, 1)",1687.368310546875,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, 1, 1, -1, -1)",1723.0850151542356,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, 1, 1, -1, -1)",0.0009165595418955238,fraction
+genome,empirical_directional_ratio,"(1, -1, 1, 1, -1, -1)",1687.5972183263207,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, 1, 1, -1, 1)",1725.429679193957,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, 1, 1, -1, 1)",0.0010832429003122034,fraction
+genome,empirical_directional_ratio,"(1, -1, 1, 1, -1, 1)",1687.5408702330863,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, 1, 1, 1, -1)",1717.9131501837144,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, 1, 1, 1, -1)",0.0010388484163777326,fraction
+genome,empirical_directional_ratio,"(1, -1, 1, 1, 1, -1)",1687.465739442107,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, -1, 1, 1, 1, 1)",1719.935992433781,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, -1, 1, 1, 1, 1)",0.0012277436122906705,fraction
+genome,empirical_directional_ratio,"(1, -1, 1, 1, 1, 1)",1687.4469567443618,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, -1, -1, -1, -1)",2194.1909012216747,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, -1, -1, -1, -1)",0.001031217722802647,fraction
+genome,empirical_directional_ratio,"(1, 1, -1, -1, -1, -1)",2172.134652527377,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, -1, -1, -1, 1)",2195.7336136668405,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, -1, -1, -1, 1)",0.0012187271122462411,fraction
+genome,empirical_directional_ratio,"(1, 1, -1, -1, -1, 1)",2172.1074581830935,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, -1, -1, 1, -1)",2189.492531513278,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, -1, -1, 1, -1)",0.0011687865831137058,fraction
+genome,empirical_directional_ratio,"(1, 1, -1, -1, 1, -1)",2171.998680805956,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, -1, -1, 1, 1)",2190.7364308664173,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, -1, -1, 1, 1)",0.0013812759404285707,fraction
+genome,empirical_directional_ratio,"(1, 1, -1, -1, 1, 1)",2172.0258751502406,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, -1, 1, -1, -1)",2197.7059829496893,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, -1, 1, -1, -1)",0.0009165595418955238,fraction
+genome,empirical_directional_ratio,"(1, 1, -1, 1, -1, -1)",2172.3205314009665,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, -1, 1, -1, 1)",2199.5673158466534,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, -1, 1, -1, 1)",0.0010832429003122034,fraction
+genome,empirical_directional_ratio,"(1, 1, -1, 1, -1, 1)",2172.247998619738,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, -1, 1, 1, -1)",2192.821003616535,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, -1, 1, 1, -1)",0.0010388484163777326,fraction
+genome,empirical_directional_ratio,"(1, 1, -1, 1, 1, -1)",2172.1512882447664,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, -1, 1, 1, 1)",2194.3457529525735,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, -1, 1, 1, 1)",0.0012277436122906705,fraction
+genome,empirical_directional_ratio,"(1, 1, -1, 1, 1, 1)",2172.1271106510235,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, 1, -1, -1, -1)",2338.147307397724,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, 1, -1, -1, -1)",0.001031217722802647,fraction
+genome,empirical_directional_ratio,"(1, 1, 1, -1, -1, -1)",2312.2723720452727,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, 1, -1, -1, 1)",2339.7913447609953,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, 1, -1, -1, 1)",0.0012187271122462411,fraction
+genome,empirical_directional_ratio,"(1, 1, 1, -1, -1, 1)",2312.243423227164,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, 1, -1, 1, -1)",2332.6455214988314,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, 1, -1, 1, -1)",0.0011687865831137058,fraction
+genome,empirical_directional_ratio,"(1, 1, 1, -1, 1, -1)",2312.1276279547274,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, 1, -1, 1, 1)",2333.971155440931,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, 1, -1, 1, 1)",0.0013812759404285707,fraction
+genome,empirical_directional_ratio,"(1, 1, 1, -1, 1, 1)",2312.156576772836,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, 1, 1, -1, -1)",2342.4068853863246,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, 1, 1, -1, -1)",0.0009165595418955238,fraction
+genome,empirical_directional_ratio,"(1, 1, 1, 1, -1, -1)",2312.4702431042547,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, 1, 1, -1, 1)",2344.3904414581993,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, 1, 1, -1, 1)",0.0010832429003122034,fraction
+genome,empirical_directional_ratio,"(1, 1, 1, 1, -1, 1)",2312.3930307887535,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, 1, 1, 1, -1)",2336.6593356451494,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, 1, 1, 1, -1)",0.0010388484163777326,fraction
+genome,empirical_directional_ratio,"(1, 1, 1, 1, 1, -1)",2312.290081034751,s^-1
+genome,eckart_isotope_split_shared_curvature,"(1, 1, 1, 1, 1, 1)",2338.2842320243044,s^-1
+genome,eckart_isotope_split_shared_curvature_population,"(1, 1, 1, 1, 1, 1)",0.0012277436122906705,fraction
+genome,empirical_directional_ratio,"(1, 1, 1, 1, 1, 1)",2312.264343596251,s^-1
+ribosome,inventory_m1,"x=0.25, H=0.75,D=0.05",0.7666666666666667,fraction
+ribosome,inventory_m1,"x=0.25, H=0.75,D=0.15000000000000002",0.8,fraction
+ribosome,inventory_m1,"x=0.25, H=0.8500000000000001,D=0.05",0.7647058823529411,fraction
+ribosome,inventory_m1,"x=0.25, H=0.8500000000000001,D=0.15000000000000002",0.7941176470588235,fraction
+ribosome,inventory_m1,"x=0.5, H=0.75,D=0.05",0.5333333333333333,fraction
+ribosome,inventory_m1,"x=0.5, H=0.75,D=0.15000000000000002",0.6,fraction
+ribosome,inventory_m1,"x=0.5, H=0.8500000000000001,D=0.05",0.5294117647058824,fraction
+ribosome,inventory_m1,"x=0.5, H=0.8500000000000001,D=0.15000000000000002",0.5882352941176471,fraction
+ribosome,inventory_m1,"x=0.75, H=0.75,D=0.05",0.3,fraction
+ribosome,inventory_m1,"x=0.75, H=0.75,D=0.15000000000000002",0.4,fraction
+ribosome,inventory_m1,"x=0.75, H=0.8500000000000001,D=0.05",0.29411764705882354,fraction
+ribosome,inventory_m1,"x=0.75, H=0.8500000000000001,D=0.15000000000000002",0.38235294117647056,fraction
+ribosome,inventory_m2,"x=0.25, H=0.75,D=0.05",0.6634912503218521,fraction
+ribosome,inventory_m2,"x=0.25, H=0.75,D=0.15000000000000002",0.7427050983124842,fraction
+ribosome,inventory_m2,"x=0.25, H=0.8500000000000001,D=0.05",0.6571273299768602,fraction
+ribosome,inventory_m2,"x=0.25, H=0.8500000000000001,D=0.15000000000000002",0.731060921217857,fraction
+ribosome,inventory_m2,"x=0.5, H=0.75,D=0.05",0.39576611154024716,fraction
+ribosome,inventory_m2,"x=0.5, H=0.75,D=0.15000000000000002",0.5236067977499789,fraction
+ribosome,inventory_m2,"x=0.5, H=0.8500000000000001,D=0.05",0.3859736948711077,fraction
+ribosome,inventory_m2,"x=0.5, H=0.8500000000000001,D=0.15000000000000002",0.5041596596630251,fraction
+ribosome,inventory_m2,"x=0.75, H=0.75,D=0.05",0.19682458365518543,fraction
+ribosome,inventory_m2,"x=0.75, H=0.75,D=0.15000000000000002",0.3427050983124843,fraction
+ribosome,inventory_m2,"x=0.75, H=0.8500000000000001,D=0.05",0.1865390946827425,fraction
+ribosome,inventory_m2,"x=0.75, H=0.8500000000000001,D=0.15000000000000002",0.319296215335504,fraction
+ribosome,inventory_m3,"x=0.25, H=0.75,D=0.05",0.6170993359890166,fraction
+ribosome,inventory_m3,"x=0.25, H=0.75,D=0.15000000000000002",0.7198070701619925,fraction
+ribosome,inventory_m3,"x=0.25, H=0.8500000000000001,D=0.05",0.6081357884322506,fraction
+ribosome,inventory_m3,"x=0.25, H=0.8500000000000001,D=0.15000000000000002",0.7055079002409544,fraction
+ribosome,inventory_m3,"x=0.5, H=0.75,D=0.05",0.34704368508093014,fraction
+ribosome,inventory_m3,"x=0.5, H=0.75,D=0.15000000000000002",0.4975495263667173,fraction
+ribosome,inventory_m3,"x=0.5, H=0.8500000000000001,D=0.05",0.33491405755403336,fraction
+ribosome,inventory_m3,"x=0.5, H=0.8500000000000001,D=0.15000000000000002",0.4753801125853489,fraction
+ribosome,inventory_m3,"x=0.75, H=0.75,D=0.05",0.17013285829904518,fraction
+ribosome,inventory_m3,"x=0.75, H=0.75,D=0.15000000000000002",0.3265172193880833,fraction
+ribosome,inventory_m3,"x=0.75, H=0.8500000000000001,D=0.05",0.15894118025174064,fraction
+ribosome,inventory_m3,"x=0.75, H=0.8500000000000001,D=0.15000000000000002",0.3016799156958924,fraction
+ribosome,inventory_m4,"x=0.25, H=0.75,D=0.05",0.5916489658231409,fraction
+ribosome,inventory_m4,"x=0.25, H=0.75,D=0.15000000000000002",0.7076653287866493,fraction
+ribosome,inventory_m4,"x=0.25, H=0.8500000000000001,D=0.05",0.5811594156915882,fraction
+ribosome,inventory_m4,"x=0.25, H=0.8500000000000001,D=0.15000000000000002",0.6919034452564496,fraction
+ribosome,inventory_m4,"x=0.5, H=0.75,D=0.05",0.32332426521492963,fraction
+ribosome,inventory_m4,"x=0.5, H=0.75,D=0.15000000000000002",0.48465761361765075,fraction
+ribosome,inventory_m4,"x=0.5, H=0.8500000000000001,D=0.05",0.3101080242924722,fraction
+ribosome,inventory_m4,"x=0.5, H=0.8500000000000001,D=0.15000000000000002",0.461163843395598,fraction
+ribosome,inventory_m4,"x=0.75, H=0.75,D=0.05",0.15863226038012965,fraction
+ribosome,inventory_m4,"x=0.75, H=0.75,D=0.15000000000000002",0.3190388730120826,fraction
+ribosome,inventory_m4,"x=0.75, H=0.8500000000000001,D=0.05",0.14715351472709334,fraction
+ribosome,inventory_m4,"x=0.75, H=0.8500000000000001,D=0.15000000000000002",0.2936007172557273,fraction
+ribosome,inventory_minfinity,"x=0.25, H=0.75,D=0.05",0.5081327481546147,fraction
+ribosome,inventory_minfinity,"x=0.25, H=0.75,D=0.15000000000000002",0.668740304976422,fraction
+ribosome,inventory_minfinity,"x=0.25, H=0.8500000000000001,D=0.05",0.4924790605054523,fraction
+ribosome,inventory_minfinity,"x=0.25, H=0.8500000000000001,D=0.15000000000000002",0.6481388934544839,fraction
+ribosome,inventory_minfinity,"x=0.5, H=0.75,D=0.05",0.2581988897471611,fraction
+ribosome,inventory_minfinity,"x=0.5, H=0.75,D=0.15000000000000002",0.447213595499958,fraction
+ribosome,inventory_minfinity,"x=0.5, H=0.8500000000000001,D=0.05",0.24253562503633297,fraction
+ribosome,inventory_minfinity,"x=0.5, H=0.8500000000000001,D=0.15000000000000002",0.42008402520840293,fraction
+ribosome,inventory_minfinity,"x=0.75, H=0.75,D=0.05",0.13119931141769536,fraction
+ribosome,inventory_minfinity,"x=0.75, H=0.75,D=0.15000000000000002",0.29906975624424414,fraction
+ribosome,inventory_minfinity,"x=0.75, H=0.8500000000000001,D=0.05",0.11944371675699593,fraction
+ribosome,inventory_minfinity,"x=0.75, H=0.8500000000000001,D=0.15000000000000002",0.27227279525647985,fraction

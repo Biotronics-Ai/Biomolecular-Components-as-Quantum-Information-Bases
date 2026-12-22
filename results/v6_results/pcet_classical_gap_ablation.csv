@@ -1,0 +1,12 @@
+variant,gate_cm,q_KIE,strict_classical_gap_KIE,fitted_effective_activated_KIE,observed_KIE,caveat
+WT,800.0,54.75907635955906,1.0,45.67088333161708,52.0,"strict classical uses Q-calibrated displacement as mechanism ablation, not equally calibrated primary reference"
+E256A,800.0,49.19572217740933,1.0,41.26788481186075,55.0,"strict classical uses Q-calibrated displacement as mechanism ablation, not equally calibrated primary reference"
+R707A,800.0,50.788081520471216,1.0,42.53075055344604,47.0,"strict classical uses Q-calibrated displacement as mechanism ablation, not equally calibrated primary reference"
+I553A,800.0,118.4787286379858,1.0,94.7890499463746,77.0,"strict classical uses Q-calibrated displacement as mechanism ablation, not equally calibrated primary reference"
+L546A,800.0,105.43671118087565,1.0,84.88760327185393,85.0,"strict classical uses Q-calibrated displacement as mechanism ablation, not equally calibrated primary reference"
+L754A,800.0,86.11820730836955,1.0,70.09534816132995,82.0,"strict classical uses Q-calibrated displacement as mechanism ablation, not equally calibrated primary reference"
+I538A,800.0,81.4534723779676,1.0,66.49785741847677,65.0,"strict classical uses Q-calibrated displacement as mechanism ablation, not equally calibrated primary reference"
+V750A,800.0,51.58339314413097,1.0,43.160689157328854,57.0,"strict classical uses Q-calibrated displacement as mechanism ablation, not equally calibrated primary reference"
+I552A,800.0,54.75907635955906,1.0,45.67088333161708,60.0,"strict classical uses Q-calibrated displacement as mechanism ablation, not equally calibrated primary reference"
+I839A,800.0,51.58339314413097,1.0,43.160689157328854,72.0,"strict classical uses Q-calibrated displacement as mechanism ablation, not equally calibrated primary reference"
+W500F,800.0,63.449978283061434,1.0,52.50161337651232,61.0,"strict classical uses Q-calibrated displacement as mechanism ablation, not equally calibrated primary reference"

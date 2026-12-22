@@ -1,0 +1,98 @@
+{
+  "optical": {
+    "spectral_moment_ratio": 0.999380282746631,
+    "assumptions": "Gaussian wavenumber emission proxy; equal transition-dipole spectral weighting; effective nonradiative competition unchanged",
+    "source_conditions": "280 nm gain calibration; 295 nm MT test; 13PF to 14PF KQ comparison from separate study"
+  },
+  "DNA": {
+    "square_symmetric_shared_scale": {
+      "cal_height_eV": 0.5547565152779408,
+      "cal_scale_A": 0.7041797496697846,
+      "test_height_eV": 0.527851138828336,
+      "test_scale_A": 0.7041797496697846,
+      "cal_delta_eV": 0.0,
+      "test_delta_eV": 0.0,
+      "curvature_eV_A2": null
+    },
+    "eckart_symmetric_shared_scale": {
+      "cal_height_eV": 0.6069911253801014,
+      "cal_scale_A": 0.21761060780774022,
+      "test_height_eV": 0.5827255241353856,
+      "test_scale_A": 0.21761060780774022,
+      "cal_delta_eV": 0.0,
+      "test_delta_eV": 0.0,
+      "curvature_eV_A2": null
+    },
+    "eckart_symmetric_shared_curvature": {
+      "cal_height_eV": 0.6069911253801014,
+      "cal_scale_A": 0.21761060780774022,
+      "test_height_eV": 0.5852952932854669,
+      "test_scale_A": 0.2136861660869102,
+      "cal_delta_eV": 0.0,
+      "test_delta_eV": 0.0,
+      "curvature_eV_A2": 6.409028780137488
+    },
+    "eckart_asymmetric_shared_scale": {
+      "cal_height_eV": 0.7701668106732882,
+      "cal_scale_A": 0.2337565257264758,
+      "test_height_eV": 0.755582822711954,
+      "test_scale_A": 0.2337565257264758,
+      "cal_delta_eV": 0.1638011261776365,
+      "test_delta_eV": 0.17276288842252427,
+      "curvature_eV_A2": null
+    },
+    "eckart_asymmetric_shared_curvature": {
+      "cal_height_eV": 0.7701668106732882,
+      "cal_scale_A": 0.2337565257264758,
+      "test_height_eV": 0.7575218274417568,
+      "test_scale_A": 0.2306182820914214,
+      "cal_delta_eV": 0.1638011261776365,
+      "test_delta_eV": 0.17276288842252427,
+      "curvature_eV_A2": 6.230904308317052
+    },
+    "eckart_isotope_split_shared_scale": {
+      "cal_height_eV": 0.7727142731225667,
+      "cal_scale_A": 0.22998085491466538,
+      "test_height_eV": 0.7579875016498888,
+      "test_scale_A": 0.22998085491466538,
+      "cal_delta_H_eV": 0.1638011261776365,
+      "cal_delta_D_eV": 0.16536130257453738,
+      "test_delta_H_eV": 0.17276288842252427,
+      "pred_delta_D_eV": 0.17432306481942514,
+      "curvature_eV_A2": null
+    },
+    "eckart_isotope_split_shared_curvature": {
+      "cal_height_eV": 0.7727142731225667,
+      "cal_scale_A": 0.22998085491466538,
+      "test_height_eV": 0.7600294869025247,
+      "test_scale_A": 0.2268989305354339,
+      "cal_delta_H_eV": 0.1638011261776365,
+      "cal_delta_D_eV": 0.16536130257453738,
+      "test_delta_H_eV": 0.17276288842252427,
+      "pred_delta_D_eV": 0.17432306481942514,
+      "curvature_eV_A2": 6.461512022443775
+    }
+  },
+  "ribosome": {
+    "square_0.5A": {
+      "height_eV": 1.7212749635693678,
+      "scale_A": 0.5,
+      "width_A": 0.5
+    },
+    "square_0.8A": {
+      "height_eV": 0.7862782198782078,
+      "scale_A": 0.8,
+      "width_A": 0.8
+    },
+    "eckart_0.5A": {
+      "height_eV": 1.1795582820441788,
+      "scale_A": 0.14182408213831388,
+      "width_A": 0.5
+    },
+    "eckart_0.8A": {
+      "height_eV": 0.8765438458352306,
+      "scale_A": 0.2269185314213022,
+      "width_A": 0.8
+    }
+  }
+}

@@ -1,0 +1,11 @@
+observable,classification,coverage,source
+SLO isotope-resolved D rate,"Paired with activated classical model, not gated",All 18 final prediction instances plus sampled Q and empirical alternatives,fair_results/slo_predictions.csv
+DNA pure-D mismatch exchange rate,Paired gated Q / gated activated,"Two directions, two site counts, two viscosity choices, six local ratios; retain infeasible cases; previous architecture also retained",gated_results/dna_gated_predictions.csv
+DNA excited-state population,"Shared thermodynamic constraint, not a kinetic quantum advantage",Same paired gated grid,gated_results/dna_gated_predictions.csv
+Ribosomal D2O rate,"Paired exact Eckart and classical step, not gated",Two widths and two prefactor cases,fair_results/ribosome_equally_calibrated.csv
+MT fluorescence yield,"Effective radiative vs equivalent nonradiative branching, not a quantum witness",295 nm held-out target; 280 nm calibration not counted,data/optical.csv; precision_results/parameters.json
+MT quenching coefficient,"Effective transport vs free tubulin, no quantum model",One 14-PF target,precision_results/predictions.csv
+Ribosome proton inventory,"Classical kinetic inventory, no quantum model","All three interior points, all five scenarios and original/alternate source transcription MAE",precision_results/predictions.csv; precision_results/inventory_metrics.csv
+SLO KIE and absolute H rate; DNA apparent forward/reverse rates,"Correlated derived readouts / shared baseline, not additional independent targets","All SLO temperature protocols for KIE, absolute H predictions; DNA primary gated folds, forward and reverse rates",derived_readout_errors.csv; derived_readout_summary.csv
+Illustrative optical / DNA / ribosomal / reset models,No independently measured target; no predictive accuracy,All original computed observables unchanged,model_results.csv
+Numerical verification and input corners,"Numerical checks and deterministic robustness, not additional observed targets","All original checks, corners and infeasible cases retained",precision_results/; fair_results/; gated_results/
