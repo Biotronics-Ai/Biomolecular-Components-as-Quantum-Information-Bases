@@ -13,7 +13,7 @@ If you use this framework, its source code, datasets, or computational results i
   month        = oct,
   year         = 2026,
   publisher    = {Zenodo},
-  doi          = {rg/10.5281/zenodo.25543172},
+  doi          = {10.5281/zenodo.25543172},
   url          = {https://doi.org/10.5281/zenodo.25543172},
 }
 ```
