@@ -135,12 +135,8 @@ Run `python optimize.py` (optional `--output PATH`) for exact square/Eckart scat
 
 The controls are deliberately specified limited effective references; they are not all physically possible classical models. All data are from external publications; calibration and test labels are condition-wise and retrospective, not prospective or cross-laboratory validation. The exact supplement/raw numeric data were not available for every observation; see provenance.
 
+No new experimental measurements were collected and no synthetic values are presented as experimental data.
+
 ## GitHub release checklist
 
 1. Verify all values against the cited publications and replace graph estimates with exact supplementary values when available; regenerate results.
-2. Verify and approve the model/provenance/AI assistance disclosures. Choose a license for your own code (not selected on your behalf); third-party measurement facts remain attributable to the papers.
-3. Upload these files to a public repository, commit/tag an immutable release (e.g. v8.0), and optionally archive it with a DOI. Verify the URL and tests on GitHub.
-4. Use the actual immutable release link or DOI in the manuscript's Data and code availability statement. Do not publish a placeholder URL or claim new empirical measurements.
-5. Keep the original illustrative results separate from empirical benchmarks; disclose the negative outcomes and do not call the molecular mechanism fully validated.
-
-No new experimental measurements were collected and no synthetic values are presented as experimental data.
